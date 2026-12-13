@@ -1,10 +1,11 @@
 {
-  "version": "1.2.9",
-  "latest_version": "1.2.9",
-  "buildNumber": 49,
-  "version_code": 49,
-  "apkUrl": "https://github.com/aidilfadilah99/siaga-apk-release/releases/download/v1.2.9/siaga-mobile.apk",
-  "download_url": "https://github.com/aidilfadilah99/siaga-apk-release/releases/download/v1.2.9/siaga-mobile.apk",
-  "releaseNotes": "Pembaruan SIAGA v1.2.9: Fitur Multi-Tahun LKD (2025/2026/2027) dengan 1-Klik Salin Data Tahun Sebelumnya, Tren Antar-Tahun, serta Rapor Kesehatan Kelembagaan Desa (Peta Prioritas Pembinaan Berjenjang).",
-  "forceUpdate": false
+  "success": true,
+  "latest_version": "1.3.0",
+  "version_code": 50,
+  "download_url": "https://github.com/aidilfadilah99/siaga-apk-release/releases/download/v1.3.0/siaga-mobile.apk",
+  "apk_url": "https://github.com/aidilfadilah99/siaga-apk-release/releases/download/v1.3.0/siaga-mobile.apk",
+  "apk_size": "58.5 MB",
+  "release_notes": "Pembaruan SIAGA v1.3.0 (Rilis Sertifikat Produksi Resmi):\n• PENTING: Khusus update ke v1.3.0 ini, harap UNINSTALL aplikasi SIAGA versi lama terlebih dahulu 1 kali sebelum memasang APK v1.3.0 (karena peningkatan ke sertifikat keamanan produksi resmi).\n• Fitur Baru: Papan Pengumuman Resmi Berjenjang (Broadcast) di Beranda untuk Master, Kabupaten, Wilayah, Korcam, dan Desa.\n• Peningkatan stabilitas dan sinkronisasi penuh dengan Web Dashboard.",
+  "changelog": "Pembaruan SIAGA v1.3.0 (Rilis Sertifikat Produksi Resmi):\n• PENTING: Khusus update ke v1.3.0 ini, harap UNINSTALL aplikasi SIAGA versi lama terlebih dahulu 1 kali sebelum memasang APK v1.3.0 (karena peningkatan ke sertifikat keamanan produksi resmi).\n• Fitur Baru: Papan Pengumuman Resmi Berjenjang (Broadcast) di Beranda untuk Master, Kabupaten, Wilayah, Korcam, dan Desa.\n• Peningkatan stabilitas dan sinkronisasi penuh dengan Web Dashboard.",
+  "force_update": false
 }
